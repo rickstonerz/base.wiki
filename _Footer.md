@@ -1,0 +1,1 @@
+Copyright © 2004 Rick Stoner AI. All rights reserved.
